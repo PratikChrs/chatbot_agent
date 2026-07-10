@@ -1,0 +1,12 @@
+streamlit
+langgraph
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langgraph-checkpoint-sqlite
+faiss-cpu
+pypdf
+python-dotenv
+duckduckgo-search
+requests
